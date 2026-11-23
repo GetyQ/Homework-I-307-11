@@ -619,8 +619,6 @@ namespace Lesson4._1
             textBox1.SelectAll();
         }
 
-        // ---------- Closing ----------
-
         private void Notepad_FormClosing(object sender, FormClosingEventArgs e)
         {
             if (!ConfirmSave())
